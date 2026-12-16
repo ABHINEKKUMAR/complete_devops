@@ -1,0 +1,23 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# MkDocs generated website
+site/
+
+# macOS files
+.DS_Store
+
+# Sensitive configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary files
+*.log
+*.tmp
