@@ -1,0 +1,213 @@
+# # site_name: Complete DevOps Academy
+# site_author: Abhinek Agarwal
+# site_description: Learn DevOps from Beginner to Production
+
+# site_url: https://abhinekkumar.github.io/complete_devops/
+
+# repo_name: ABHINEKKUMAR/complete_devops
+# repo_url: https://github.com/ABHINEKKUMAR/complete_devops
+
+# theme:
+#   name: material
+
+#   icon:
+#     logo: material/console
+
+#   palette:
+#     - scheme: default
+#       primary: indigo
+#       accent: indigo
+#       toggle:
+#         icon: material/weather-night
+#         name: Switch to dark mode
+
+#     - scheme: slate
+#       primary: indigo
+#       accent: indigo
+#       toggle:
+#         icon: material/weather-sunny
+#         name: Switch to light mode
+
+#   features:
+#     - navigation.tabs
+#     - navigation.sections
+#     - navigation.top
+#     - navigation.footer
+#     - navigation.indexes
+#     - navigation.tracking
+#     - search.suggest
+#     - search.highlight
+#     - content.code.copy
+#     - content.code.annotate
+
+# plugins:
+#   - search
+
+# markdown_extensions:
+#   - admonition
+#   - attr_list
+#   - tables
+#   - pymdownx.details
+#   - pymdownx.highlight
+#   - pymdownx.superfences:
+#       custom_fences:
+#         - name: mermaid
+#           class: mermaid
+#           format: !!python/name:pymdownx.superfences.fence_code_format
+#   - pymdownx.tabbed:
+#       alternate_style: true
+#   - pymdownx.tasklist:
+#       custom_checkbox: true
+#   - toc:
+#       permalink: true
+
+# # nav:
+# #   - Home: index.md
+
+
+
+# nav:
+#   - Home: index.md
+#   - Linux:
+#       - Overview: linux/index.md
+#       - Chapter 01 - Introduction:
+#           - Overview: linux/01-introduction/index.md
+#           - Theory: linux/01-introduction/theory.md
+#           - Commands: linux/01-introduction/commands.md
+#           - Practical: linux/01-introduction/practical.md
+#           - Examples: linux/01-introduction/examples.md
+#           - Troubleshooting: linux/01-introduction/troubleshooting.md
+#           - Assignment: linux/01-introduction/assignment.md
+#           - Solutions: linux/01-introduction/solutions.md
+#           - Quiz: linux/01-introduction/quiz.md
+#           - Interview Questions: linux/01-introduction/interview-questions.md
+
+# copyright: Copyright &copy; 2026 Abhinek Agarwal
+
+
+
+
+# Website Information
+site_name: Complete DevOps Academy
+site_author: Abhinek Agarwal
+site_description: Learn DevOps from Beginner to Production
+site_url: https://abhinekkumar.github.io/complete_devops/
+
+# GitHub Repository
+repo_name: ABHINEKKUMAR/complete_devops
+repo_url: https://github.com/ABHINEKKUMAR/complete_devops
+edit_uri: edit/main/docs/
+
+# Website Directories
+docs_dir: docs
+site_dir: site
+
+# Website Theme
+theme:
+  name: material
+  language: en
+
+  icon:
+    logo: material/console
+    repo: fontawesome/brands/github
+
+  # Light and Dark Mode
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+  # Website Features
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.tracking
+    - navigation.indexes
+    - navigation.path
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+
+# Plugins
+plugins:
+  - search
+
+# Markdown Extensions
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+
+  - toc:
+      permalink: true
+
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+  - pymdownx.tabbed:
+      alternate_style: true
+
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+# Website Navigation
+nav:
+  - Home: index.md
+
+  - Linux:
+      - Overview: linux/index.md
+
+      - Chapter 01 - Introduction:
+          - Overview: linux/01-introduction/index.md
+          - Theory: linux/01-introduction/theory.md
+          - Commands: linux/01-introduction/commands.md
+          - Practical: linux/01-introduction/practical.md
+          - Real-World Examples: linux/01-introduction/examples.md
+          - Troubleshooting: linux/01-introduction/troubleshooting.md
+          - Assignment: linux/01-introduction/assignment.md
+          - Solutions: linux/01-introduction/solutions.md
+          - Quiz: linux/01-introduction/quiz.md
+          - Interview Questions: linux/01-introduction/interview-questions.md
+
+# Social Links
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/ABHINEKKUMAR
+      name: GitHub Profile
+
+# Copyright
+copyright: Copyright &copy; 2026 Abhinek Agarwal
